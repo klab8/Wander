@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,">
+<title>Wander — 道まかせの旅</title>
+<style>
+:root{color-scheme:dark;--bg:#151c19;--panel:#202925;--line:#35413a;--text:#f2f5ee;--muted:#aab8ad;--green:#b9ef8e;--dark:#19251b;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);-webkit-tap-highlight-color:transparent}button,select{font:inherit}button{cursor:pointer;color:inherit;border:1px solid var(--line);border-radius:14px;background:var(--panel);font-weight:650;min-height:48px}button:focus-visible,select:focus-visible{outline:3px solid var(--green);outline-offset:3px}button:disabled{opacity:.4;cursor:not-allowed}main{max-width:760px;margin:auto;padding:28px 18px 30px}header{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}.brand{font-size:36px;line-height:1;letter-spacing:-2px;font-weight:800}.brand span{color:var(--green)}.sub{font-size:12px;color:var(--muted);margin-top:7px}.private{font-size:11px;color:var(--green);white-space:nowrap;border:1px solid #4d6248;padding:7px 10px;border-radius:99px}.dashboard{display:grid;gap:14px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:18px}.status{display:flex;justify-content:space-between;align-items:center;gap:12px}.stat-label{color:var(--muted);font-size:11px}.stat-value{font-size:22px;font-weight:750;font-variant-numeric:tabular-nums}.stats{display:flex;gap:24px}.mode-tag{font-size:12px;color:var(--muted);text-align:right}.map{overflow:hidden;position:relative;height:285px;border-radius:16px;background:#2e3b31;margin-top:17px;isolation:isolate}.map:before,.map:after{content:"";position:absolute;background:#46504a;z-index:-1}.map:before{width:31%;height:100%;left:34.5%;border-left:2px solid #657266;border-right:2px solid #657266}.map:after{height:32%;width:100%;top:34%;border-top:2px solid #657266;border-bottom:2px solid #657266}.block{position:absolute;background:#35473a;border:1px solid #435648;border-radius:9px;width:23%;height:24%;z-index:-2}.nw{top:4%;left:5%}.ne{top:4%;right:5%}.sw{bottom:4%;left:5%}.se{bottom:4%;right:5%}.laneV,.laneH{position:absolute;z-index:0;opacity:.65}.laneV{left:50%;height:100%;width:2px;background:repeating-linear-gradient(to bottom,#9eaa9e 0 12px,transparent 12px 24px)}.laneH{top:50%;width:100%;height:2px;background:repeating-linear-gradient(to right,#9eaa9e 0 12px,transparent 12px 24px)}.cross{position:absolute;left:34.5%;top:34%;width:31%;height:32%;background:#46504a}.route{position:absolute;background:var(--green);border-radius:10px;transition:opacity .18s}.stem{width:9px;height:37%;top:50%;left:calc(50% - 4.5px)}.branch{width:9px;height:38%;bottom:50%;left:calc(50% - 4.5px)}.map[data-dir=left] .branch{width:36%;height:9px;top:calc(50% - 4.5px);left:14%}.map[data-dir=right] .branch{width:36%;height:9px;top:calc(50% - 4.5px);left:50%}.head{position:absolute;width:27px;height:27px;border-top:9px solid var(--green);border-right:9px solid var(--green);border-radius:4px;left:50%;top:12%;transform:translate(-50%,-38%) rotate(-45deg)}.map[data-dir=left] .head{left:14%;top:50%;transform:translate(-38%,-50%) rotate(-135deg)}.map[data-dir=right] .head{left:86%;top:50%;transform:translate(-62%,-50%) rotate(45deg)}.dot{position:absolute;left:50%;top:87%;width:21px;height:21px;border-radius:50%;background:#f9fff5;border:4px solid var(--green);transform:translate(-50%,-50%);box-shadow:0 0 0 5px #b9ef8e33}.map[data-dir=none] .route,.map[data-dir=none] .head,.map[data-dir=none] .dot{opacity:0}.map[data-dir=none] .center-note{display:grid}.center-note{display:none;position:absolute;inset:0;place-content:center;text-align:center;color:#dbe9d9;font-weight:700;z-index:2;background:#1e302448}.result{text-align:center;padding:16px 0 6px}.result small{color:var(--muted);font-size:12px}.result strong{display:block;font-size:46px;color:var(--green);line-height:1.2;letter-spacing:-1px;margin-top:5px}.result p{margin:6px 0 0;font-size:12px;color:var(--muted);min-height:1.5em}.label{font-size:13px;font-weight:700;margin:0 0 10px}.choices{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.choice{padding:9px 5px;font-size:13px}.choice span{display:block;font-size:25px;line-height:1.1;margin-bottom:4px}.choice[aria-pressed=true]{border-color:var(--green);color:var(--green);background:#2b3b2c}.primary{background:var(--green);color:var(--dark);border:0;font-size:17px;width:100%;min-height:60px;margin-top:14px}.primary:active:not(:disabled){transform:scale(.985)}.secondary{width:100%;margin-top:8px;color:var(--muted);font-size:13px}.section-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.section-head h2{font-size:15px;margin:0}.section-head span{font-size:11px;color:var(--muted)}.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.mode{padding:9px 4px;min-height:66px;font-size:13px}.mode small{display:block;font-size:10px;font-weight:400;color:var(--muted);margin-top:4px}.mode[aria-pressed=true]{background:#334431;border-color:var(--green);color:var(--green)}.limits{display:flex;gap:8px;margin-top:14px}.limits label{flex:1;font-size:11px;color:var(--muted);min-width:0}select{margin-top:5px;border:1px solid var(--line);background:#19221e;color:var(--text);border-radius:10px;padding:10px 7px;width:100%;font-size:14px}.odds{display:flex;gap:5px;height:5px;border-radius:9px;overflow:hidden;margin-top:12px}.odds span{background:var(--green);border-radius:5px}.odds span:nth-child(2){background:#6f9e69}.odds span:nth-child(3){background:#93bf7b}.history{display:flex;gap:6px;flex-wrap:wrap;min-height:32px}.history span{display:grid;place-items:center;width:32px;height:32px;border-radius:9px;background:#2e3a32;font-size:17px;font-weight:700;color:var(--green)}.history .empty{display:block;width:auto;height:auto;color:var(--muted);background:none;font-size:13px;font-weight:400}.notice{font-size:12px;line-height:1.7;color:#c8d0c5;margin:0}.notice strong{color:var(--text)}footer{margin-top:18px;text-align:center;font-size:11px;color:var(--muted);line-height:1.8}dialog{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:22px;width:min(90vw,400px);padding:24px}dialog::backdrop{background:#000a}dialog h2{margin:0 0 10px}dialog p{color:var(--muted);line-height:1.7;font-size:14px}.dialog-buttons{display:flex;gap:8px}.dialog-buttons button{flex:1}.dialog-buttons .yes{color:var(--dark);background:var(--green);border:0}.done{color:var(--green);font-weight:700}@media(min-width:650px){main{padding-top:38px}.dashboard{grid-template-columns:1.2fr 1fr;align-items:start}.hero{grid-row:span 3}.settings,.log,.safety{grid-column:2}.map{height:330px}}@media(max-width:380px){main{padding:18px 12px}.panel{padding:14px}.map{height:235px}.brand{font-size:31px}.private{font-size:10px}.stats{gap:15px}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Wander — lime / white / black */
+:root{color-scheme:light;--bg:#ffffff;--panel:#ffffff;--line:#dddddd;--text:#101010;--muted:#5d5d5d;--green:#b7ff00;--dark:#101010}
+body{background:#fff;color:#101010}
+.brand{color:#101010}.brand span{color:var(--green);text-shadow:0 0 1px #101010}
+.private{background:var(--green);color:#101010;border-color:#101010;font-weight:750}
+.panel{background:#fff;border-color:#d7d7d7}
+.hero{color-scheme:dark;background:#101010;border-color:#101010;--panel:#202020;--line:#444;--text:#fff;--muted:#b5b5b5;color:#fff}
+.hero .result strong{color:var(--green)}
+.hero .choice[aria-pressed=true]{border-color:var(--green);background:#252525;color:var(--green)}
+.hero .secondary{color:#d0d0d0}
+.map{background:#181818;border:1px solid #343434}
+.map:before,.map:after{background:#383838;border-color:#666}
+.block{background:#232323;border-color:#303030}
+.laneV{background:repeating-linear-gradient(to bottom,#a1a1a1 0 12px,transparent 12px 24px)}
+.laneH{background:repeating-linear-gradient(to right,#a1a1a1 0 12px,transparent 12px 24px)}
+.cross{background:#383838}
+.dot{background:#fff;border-color:var(--green);box-shadow:0 0 0 5px #b7ff0033}
+.center-note{color:#fff;background:#0005}
+.mode{background:#f8f8f8;color:#101010;border-color:#dedede}
+.mode[aria-pressed=true]{background:var(--green);border-color:#101010;color:#101010}
+.mode small,.mode[aria-pressed=true] small{color:#505050}
+.odds span{background:#b7ff00}.odds span:nth-child(2){background:#101010}.odds span:nth-child(3){background:#929292}
+select{background:#fafafa;color:#101010;border-color:#d5d5d5}
+.history span{background:#101010;color:var(--green)}
+.history .empty{background:none;color:#5d5d5d}
+.notice{color:#555}.notice strong{color:#101010}
+footer{color:#646464}
+dialog{background:#fff;color:#101010;border-color:#101010}
+dialog .yes{color:#101010;background:var(--green)}
+button:focus-visible,select:focus-visible{outline-color:#101010}
+.hero button:focus-visible{outline-color:var(--green)}
+
+</style>
+</head>
+<body><main>
+<header><div><div class="brand">wander<span>.</span></div><div class="sub">道まかせの旅</div></div><span class="private">● 位置情報なし</span></header>
+<div class="dashboard">
+<section class="panel hero" aria-label="進行方向ルーレット">
+<div class="status"><div class="stats"><div><div class="stat-label">抽選回数</div><div class="stat-value" id="count">0 回</div></div><div><div class="stat-label">経過時間</div><div class="stat-value" id="clock">00:00</div></div></div><div class="mode-tag" id="state">準備中</div></div>
+<div class="map" id="map" data-dir="none" aria-hidden="true"><div class="block nw"></div><div class="block ne"></div><div class="block sw"></div><div class="block se"></div><div class="laneV"></div><div class="laneH"></div><div class="cross"></div><div class="route stem"></div><div class="route branch"></div><div class="head"></div><div class="dot"></div><div class="center-note">目的地のない旅へ</div></div>
+<div class="result" aria-live="polite"><small id="resultLabel">次の進行方向</small><strong id="result">—</strong><p id="message">通行可能な方向を選んで出発しよう。</p></div>
+<div class="label">通行可能な方向</div><div class="choices" id="choices"><button class="choice" data-dir="left" aria-pressed="true"><span>←</span>左折</button><button class="choice" data-dir="straight" aria-pressed="true"><span>↑</span>直進</button><button class="choice" data-dir="right" aria-pressed="true"><span>→</span>右折</button></div>
+<button class="primary" id="draw">旅を始める</button><button class="secondary" id="end" hidden>旅を終了する</button><button class="secondary" id="reset" hidden>新しい旅を始める</button>
+</section>
+<section class="panel settings"><div class="section-head"><h2>旅の設定</h2><span id="settingsStatus">出発前に選択</span></div><div class="modes" id="modes"><button class="mode" data-mode="random" aria-pressed="true">完全放浪<small>均等な確率</small></button><button class="mode" data-mode="easy" aria-pressed="false">気まま旅<small>直進が多め</small></button><button class="mode" data-mode="explore" aria-pressed="false">探検<small>曲がることが多め</small></button></div>
+<div class="odds" aria-hidden="true"><span id="barLeft"></span><span id="barStraight"></span><span id="barRight"></span></div><div class="mode-tag" id="oddsText" style="text-align:left;margin-top:7px"></div>
+<div class="limits"><label>抽選回数の上限<select id="maxTurns"><option value="0">制限なし</option><option value="5">5 回</option><option value="10">10 回</option><option value="20">20 回</option><option value="30">30 回</option></select></label><label>時間の上限<select id="maxMinutes"><option value="0">制限なし</option><option value="15">15 分</option><option value="30">30 分</option><option value="60">60 分</option><option value="120">120 分</option></select></label></div></section>
+<section class="panel log"><div class="section-head"><h2>方向の記録</h2><span>今回の旅のみ</span></div><div class="history" id="history"><span class="empty">まだ抽選していません。</span></div></section>
+<section class="panel safety"><p class="notice"><strong>安全が最優先。</strong><br>運転者は走行中や信号待ち中に操作しないでください。同乗者が操作するか、安全な場所に駐車してから使用してください。道路標識・交通規制を守り、危険な道には進まないでください。これはナビではなく、抽選ツールです。</p></section>
+</div><footer>KLAB8 · Wander v1.1<br>位置情報・アカウント・アクセス解析なし。抽選履歴はページを閉じると消えます。</footer>
+</main>
+<dialog id="confirm"><h2>旅を終了する？</h2><p>今回の抽選を終了します。方向の記録はこのページ内で見返せます。</p><div class="dialog-buttons"><button id="cancel">続ける</button><button class="yes" id="finish">終了する</button></div></dialog>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const directions=['left','straight','right'];
+const names={left:'左折',straight:'直進',right:'右折'};
+const arrows={left:'←',straight:'↑',right:'→'};
+const weights={random:[1,1,1],easy:[2,6,2],explore:[4,2,4]};
+const choices=[...document.querySelectorAll('.choice')],modes=[...document.querySelectorAll('.mode')];
+let selected=new Set(directions),mode='random',history=[],phase='ready',started=0,ended=0,reason='',last=null;
+function drawDirection(random=Math.random){const ws=weights[mode].map((w,i)=>selected.has(directions[i])?w:0),total=ws.reduce((a,b)=>a+b,0);if(!total)return null;let point=random()*total;for(let i=0;i<ws.length;i++){if(ws[i]&&point<ws[i])return directions[i];point-=ws[i];}return directions.findLast(d=>selected.has(d));}
+function elapsed(){return phase==='ready'?0:Math.max(0,Math.floor(((phase==='done'?ended:Date.now())-started)/1000));}
+function formatTime(s){return [Math.floor(s/60),s%60].map(n=>String(n).padStart(2,'0')).join(':');}
+function renderOdds(){const ws=weights[mode].map((w,i)=>selected.has(directions[i])?w:0),total=ws.reduce((a,b)=>a+b,0);const pct=ws.map(w=>total?Math.round(w/total*100):0);if(total){const largest=ws.indexOf(Math.max(...ws));pct[largest]+=100-pct.reduce((a,b)=>a+b,0);}['barLeft','barStraight','barRight'].forEach((id,i)=>$(id).style.width=pct[i]+'%');$('oddsText').textContent=total?'左折 '+pct[0]+'% ・ 直進 '+pct[1]+'% ・ 右折 '+pct[2]+'%':'方向を1つ以上選んでください。';}
+function render(){const running=phase==='running',done=phase==='done';$('count').textContent=history.length+' 回';$('clock').textContent=formatTime(elapsed());$('state').textContent=done?'旅は終了':running?'放浪中':'準備中';$('settingsStatus').textContent=phase==='ready'?'出発前に選択':'旅の開始時に固定';$('map').dataset.dir=last||'none';$('result').textContent=done?'旅の終わり':last?names[last]:'—';$('resultLabel').textContent=done?'放浪完了':'次の進行方向';$('message').textContent=done?reason:phase==='ready'?'通行可能な方向を選んで出発しよう。':selected.size===0?'通行可能な方向を選択してください。':names[last]+'できる場合のみ進んでください。';$('draw').textContent=phase==='ready'?'旅を始める':'次の方向を決める';$('draw').hidden=done;$('draw').disabled=selected.size===0||done;$('end').hidden=!running;$('reset').hidden=!done;
+const finalTurn=running&&Number($('maxTurns').value)>0&&history.length>=Number($('maxTurns').value);if(finalTurn){$('draw').disabled=true;$('message').textContent='最後の抽選です。安全に進んでから旅を終了しよう。';$('end').textContent='旅を完了する';}else $('end').textContent='旅を終了する';choices.forEach(b=>{b.setAttribute('aria-pressed',String(selected.has(b.dataset.dir)));b.disabled=done||finalTurn;});modes.forEach(b=>{b.setAttribute('aria-pressed',String(mode===b.dataset.mode));b.disabled=phase!=='ready';});$('maxTurns').disabled=phase!=='ready';$('maxMinutes').disabled=phase!=='ready';renderOdds();
+const log=$('history');log.replaceChildren();if(!history.length){const s=document.createElement('span');s.className='empty';s.textContent='まだ抽選していません。';log.append(s);}else for(const [i,d] of history.entries()){const s=document.createElement('span');s.textContent=arrows[d];s.title=(i+1)+'回目：'+names[d];s.setAttribute('aria-label',s.title);log.append(s);}}
+function stop(msg){if(phase!=='running')return;ended=Date.now();phase='done';reason=msg;if($('confirm').open)$('confirm').close();render();}
+function checkLimit(){if(phase!=='running')return false;const minutes=Number($('maxMinutes').value),turns=Number($('maxTurns').value);if(minutes&&elapsed()>=minutes*60){stop('設定した時間に到達しました。安全な場所で旅を終えよう。');return true;}if(turns&&history.length>=turns){stop('設定した抽選回数に到達しました。最後の方向：'+names[last]);return true;}return false;}
+choices.forEach(b=>b.addEventListener('click',()=>{const d=b.dataset.dir;if(selected.has(d))selected.delete(d);else selected.add(d);render();}));
+modes.forEach(b=>b.addEventListener('click',()=>{if(phase==='ready'){mode=b.dataset.mode;render();}}));
+$('draw').addEventListener('click',()=>{if(phase==='done'||!selected.size||checkLimit())return;const d=drawDirection();if(!d)return;if(phase==='ready'){phase='running';started=Date.now();}last=d;history.push(d);render();const turns=Number($('maxTurns').value);if(turns&&history.length>=turns){$('draw').disabled=true;$('message').textContent='最後の抽選です。安全に進んでから旅を終了しよう。';$('end').textContent='旅を完了する';}});
+$('end').addEventListener('click',()=>{const turns=Number($('maxTurns').value);if(turns&&history.length>=turns)stop('設定した抽選回数に到達しました。最後の方向：'+names[last]);else $('confirm').showModal();});
+$('cancel').addEventListener('click',()=>$('confirm').close());$('finish').addEventListener('click',()=>stop('お疲れさま。今日はどんな道に出会えたかな。'));
+$('reset').addEventListener('click',()=>{phase='ready';history=[];last=null;started=ended=0;reason='';selected=new Set(directions);$('end').textContent='旅を終了する';render();});
+setInterval(()=>{if(phase==='running'){$('clock').textContent=formatTime(elapsed());const minutes=Number($('maxMinutes').value);if(minutes&&elapsed()>=minutes*60)stop('設定した時間に到達しました。安全な場所で旅を終えよう。');}},500);
+render();
+</script></body></html>
